@@ -257,3 +257,5 @@ footer .wrap{grid-template-columns:1fr 1fr}
 body{padding-bottom:64px}
 .sidecard{position:static}
 }
+
+html,body{overflow-x:hidden}
